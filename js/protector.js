@@ -46,7 +46,7 @@
     window.dispatchEvent(new CustomEvent("saad:shield-released"));
   }
 
-  // 1. Seal Canvas readback APIs so extensions / console scripts cannot extract image pixels
+  // 1. Disable common canvas exports as a UI deterrent; not a security boundary
   (function sealCanvasReadback() {
     const blockedError = () => {
       showToast("التصدير واستخراج الصور معطّلان لحماية حقوق المشروع");
@@ -126,16 +126,11 @@
     if (key === "printscreen" || e.keyCode === 44) {
       e.preventDefault();
       e.stopPropagation();
-      try {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText("محتوى محمي — عمارة سعد البقمي التجارية").catch(() => {});
-        }
-      } catch (_) {}
       engageShield(
         "تم رصد محاولة التقاط لقطة شاشة. الصور محجوبة لحماية حقوق عمارة سعد البقمي التجارية.",
         1800
       );
-      showToast("تم حظر التقاط الشاشة");
+      showToast("تم إخفاء العرض مؤقتاً");
       return false;
     }
 
@@ -143,8 +138,8 @@
     if (ctrlOrMeta && e.shiftKey && ["3", "4", "5", "s"].includes(key)) {
       e.preventDefault();
       e.stopPropagation();
-      engageShield("تم تفعيل وضع الحماية الفوري لمنع التقاط الشاشة.", 1500);
-      showToast("التقاط الشاشة غير متاح");
+      engageShield("تم إخفاء العرض مؤقتاً لحماية المحتوى.", 1500);
+      showToast("تم إخفاء العرض مؤقتاً");
       return false;
     }
 
@@ -164,7 +159,7 @@
     ) {
       e.preventDefault();
       e.stopPropagation();
-      showToast("أدوات الفحص معطّلة لحماية أصول المعرض");
+      showToast("اختصار الفحص معطّل في هذا العرض");
       return false;
     }
 
@@ -221,6 +216,9 @@
       releaseShield(false);
     });
   }
+
+  window.addEventListener("pagehide", () => engageShield("تم إخفاء العرض مؤقتاً.", 0));
+  if (document.visibilityState === "hidden") engageShield("عُد إلى نافذة العرض للمتابعة.", 0);
 
   // Expose minimal safe hook for gallery status messages
   window.__SAAD_SHIELD__ = {

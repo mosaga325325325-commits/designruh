@@ -111,7 +111,9 @@ body.is-shielded .privacy-shield {
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.18s ease, transform 0.18s ease;
-  white-space: nowrap;
+  width: max-content;
+  max-width: 92vw;
+  text-align: center;
 }
 
 .protection-toast.is-visible {
@@ -148,6 +150,7 @@ body.is-shielded .privacy-shield {
 }
 
 .shot-frame {
+  position: relative;
   width: 100%;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -159,8 +162,13 @@ body.is-shielded .privacy-shield {
 .shot-canvas {
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
 }
+
+.zone-heading { margin: 12px 0 0; font-size: 1rem; color: var(--accent); }
+.shot-message { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; }
+.shot-message[hidden] { display: none; }
+.shot-frame:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.lightbox-counter { position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); font-size: .8rem; text-align: center; pointer-events: none; }
 
 /* Minimal Fullscreen Lightbox */
 .lightbox {

@@ -6,10 +6,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>عمارة سعد البقمي التجارية</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=20261212" />
 </head>
 <body class="protected-surface" oncontextmenu="return false;" ondragstart="return false;" onselectstart="return false;">
   <!-- Instant Privacy Shield (activates on window blur, visibility hidden, PrintScreen, or print) -->
@@ -34,6 +31,8 @@
     </header>
 
     <main class="container main-content">
+      <p id="gallery-status" role="status">جارٍ تحميل المعرض…</p>
+      <noscript>يرجى تفعيل JavaScript لعرض الصور.</noscript>
       <section id="gallery-grid" class="gallery-stream" aria-label="عرض الصور"></section>
     </main>
   </div>
@@ -45,6 +44,7 @@
     <div id="canvas-viewport" class="canvas-viewport">
       <canvas id="lightbox-canvas" class="lightbox__canvas"></canvas>
     </div>
+    <p id="lightbox-counter" class="lightbox-counter" role="status"></p>
     <button id="next-shot-btn" type="button" class="lb-nav lb-nav--next" aria-label="التالي">‹</button>
   </div>
 
@@ -53,9 +53,7 @@
     <p>عمارة سعد البقمي التجارية — الطباعة والحفظ غير متاحين.</p>
   </div>
 
-  <script src="data/exterior.js"></script>
-  <script src="data/interior.js"></script>
-  <script src="js/protector.js"></script>
-  <script src="js/gallery.js"></script>
+  <script src="js/protector.js?v=20261212"></script>
+  <script src="js/gallery-v2.js?v=20261212"></script>
 </body>
 </html>

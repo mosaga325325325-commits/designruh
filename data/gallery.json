@@ -1,0 +1,104 @@
+{
+  "records": [
+    {
+      "id": "shot-01",
+      "zone": "ZONE_1",
+      "zoneLabel": "الزون الأول",
+      "label": "لقطة عامة للمبنى — مقطع واسع",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-01.bin",
+      "key": "+Mixfp0y0P4XkBTuAmaYEvMCWNx9QEW5R7YHMMfCxcI="
+    },
+    {
+      "id": "shot-02",
+      "zone": "ZONE_1",
+      "zoneLabel": "الزون الأول",
+      "label": "لقطة واسعة للبهو والجلسات",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-02.bin",
+      "key": "1uYdZpHFjJPVuOsth8uqurNmeF8QUdRTANRmbxaK6YU="
+    },
+    {
+      "id": "shot-03",
+      "zone": "ZONE_1",
+      "zoneLabel": "الزون الأول",
+      "label": "الاستقبال",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-03.bin",
+      "key": "7ArXQVOJPkNoEJOsadaYRZ22hvVi4968JPz8BCxg7eQ="
+    },
+    {
+      "id": "shot-04",
+      "zone": "ZONE_1",
+      "zoneLabel": "الزون الأول",
+      "label": "بهو الدور العلوي",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-04.bin",
+      "key": "dA5n3NexRpyGndqYGjhfdLIDLYLcQo0ArN2sdmMTKgE="
+    },
+    {
+      "id": "shot-05",
+      "zone": "ZONE_1",
+      "zoneLabel": "الزون الأول",
+      "label": "المصعد",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-05.bin",
+      "key": "vv4DJAuS9Nx6X6KZb3YR/LgluYhbrVXVInHVYiV6rLU="
+    },
+    {
+      "id": "shot-06",
+      "zone": "ZONE_1",
+      "zoneLabel": "الزون الأول",
+      "label": "الأبواب والممر",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-06.bin",
+      "key": "VCRHbrhAhSWqSaBz3ibHSnzpFUDn712/kbOsxQV6fIQ="
+    },
+    {
+      "id": "shot-07",
+      "zone": "ZONE_2",
+      "zoneLabel": "الزون الثاني",
+      "label": "لقطة عامة للزون — مقطع واسع",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-07.bin",
+      "key": "xg45qXDASgJiGhNpAEXAW9gY8kQ4LhwLcLF7khxdO24="
+    },
+    {
+      "id": "shot-08",
+      "zone": "ZONE_2",
+      "zoneLabel": "الزون الثاني",
+      "label": "لقطة عامة للأدوار والمصعد",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-08.bin",
+      "key": "YVqZdc8JV58KNFNPOBhGkvtO/keQn0vszF4miBozFWs="
+    },
+    {
+      "id": "shot-09",
+      "zone": "ZONE_2",
+      "zoneLabel": "الزون الثاني",
+      "label": "بهو المصعد",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-09.bin",
+      "key": "qgzRRfG+XX4wIMd8w9U7Y6ITfzItkns+L3qCUIX95GM="
+    },
+    {
+      "id": "shot-10",
+      "zone": "ZONE_2",
+      "zoneLabel": "الزون الثاني",
+      "label": "الدرج والمصعد",
+      "width": 1672,
+      "height": 941,
+      "asset": "data/shot-10.bin",
+      "key": "FCpYYIa3DJ49DmrlQVBpyVY1HFeU2Kb10uG5hjr9YF4="
+    }
+  ]
+}
