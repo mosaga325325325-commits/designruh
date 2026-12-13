@@ -13,7 +13,7 @@
       "label": "لقطة عامة للمبنى — مقطع واسع",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-01.webp",
+      "preview": "data/previews/shot-01.webp?v=20261213-q15",
       "full": "data/full/shot-01.bin"
     },
     {
@@ -23,7 +23,7 @@
       "label": "لقطة واسعة للبهو والجلسات",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-02.webp",
+      "preview": "data/previews/shot-02.webp?v=20261213-q15",
       "full": "data/full/shot-02.bin"
     },
     {
@@ -33,7 +33,7 @@
       "label": "الاستقبال",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-03.webp",
+      "preview": "data/previews/shot-03.webp?v=20261213-q15",
       "full": "data/full/shot-03.bin"
     },
     {
@@ -43,7 +43,7 @@
       "label": "بهو الدور العلوي",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-04.webp",
+      "preview": "data/previews/shot-04.webp?v=20261213-q15",
       "full": "data/full/shot-04.bin"
     },
     {
@@ -53,7 +53,7 @@
       "label": "المصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-05.webp",
+      "preview": "data/previews/shot-05.webp?v=20261213-q15",
       "full": "data/full/shot-05.bin"
     },
     {
@@ -63,7 +63,7 @@
       "label": "الأبواب والممر",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-06.webp",
+      "preview": "data/previews/shot-06.webp?v=20261213-q15",
       "full": "data/full/shot-06.bin"
     },
     {
@@ -73,7 +73,7 @@
       "label": "لقطة عامة للزون — مقطع واسع",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-07.webp",
+      "preview": "data/previews/shot-07.webp?v=20261213-q15",
       "full": "data/full/shot-07.bin"
     },
     {
@@ -83,7 +83,7 @@
       "label": "لقطة عامة للأدوار والمصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-08.webp",
+      "preview": "data/previews/shot-08.webp?v=20261213-q15",
       "full": "data/full/shot-08.bin"
     },
     {
@@ -93,7 +93,7 @@
       "label": "بهو المصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-09.webp",
+      "preview": "data/previews/shot-09.webp?v=20261213-q15",
       "full": "data/full/shot-09.bin"
     },
     {
@@ -103,7 +103,7 @@
       "label": "الدرج والمصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-10.webp",
+      "preview": "data/previews/shot-10.webp?v=20261213-q15",
       "full": "data/full/shot-10.bin"
     }
   ]

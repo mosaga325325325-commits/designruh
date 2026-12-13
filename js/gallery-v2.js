@@ -207,7 +207,7 @@
     if (fullBitmap) draw(lightCanvas, fullBitmap);
   });
   try {
-    const response = await fetch("data/gallery.json?v=20261213");
+    const response = await fetch("data/gallery.json?v=20261213-q15");
     if (!response.ok) throw new Error(`Manifest: ${response.status}`);
     ({ records, pinLock } = await response.json());
     if (!Array.isArray(records) || !records.length) throw new Error("Empty gallery");
