@@ -1,4 +1,10 @@
 {
+  "pinLock": {
+    "iterations": 600000,
+    "salt": "+zDIEORogEnfvQNjDiFZIw==",
+    "iv": "xjI7qKhVSPH21U0C",
+    "wrappedKey": "2PXJHwu9qw/kUeUvFzjIGom21bTWViwF2Pqw7Y0jcxpDeJTueCRa3cwmt+OY+i4B"
+  },
   "records": [
     {
       "id": "shot-01",
@@ -7,8 +13,8 @@
       "label": "لقطة عامة للمبنى — مقطع واسع",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-01.bin",
-      "key": "+Mixfp0y0P4XkBTuAmaYEvMCWNx9QEW5R7YHMMfCxcI="
+      "preview": "data/previews/shot-01.webp",
+      "full": "data/full/shot-01.bin"
     },
     {
       "id": "shot-02",
@@ -17,8 +23,8 @@
       "label": "لقطة واسعة للبهو والجلسات",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-02.bin",
-      "key": "1uYdZpHFjJPVuOsth8uqurNmeF8QUdRTANRmbxaK6YU="
+      "preview": "data/previews/shot-02.webp",
+      "full": "data/full/shot-02.bin"
     },
     {
       "id": "shot-03",
@@ -27,8 +33,8 @@
       "label": "الاستقبال",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-03.bin",
-      "key": "7ArXQVOJPkNoEJOsadaYRZ22hvVi4968JPz8BCxg7eQ="
+      "preview": "data/previews/shot-03.webp",
+      "full": "data/full/shot-03.bin"
     },
     {
       "id": "shot-04",
@@ -37,8 +43,8 @@
       "label": "بهو الدور العلوي",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-04.bin",
-      "key": "dA5n3NexRpyGndqYGjhfdLIDLYLcQo0ArN2sdmMTKgE="
+      "preview": "data/previews/shot-04.webp",
+      "full": "data/full/shot-04.bin"
     },
     {
       "id": "shot-05",
@@ -47,8 +53,8 @@
       "label": "المصعد",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-05.bin",
-      "key": "vv4DJAuS9Nx6X6KZb3YR/LgluYhbrVXVInHVYiV6rLU="
+      "preview": "data/previews/shot-05.webp",
+      "full": "data/full/shot-05.bin"
     },
     {
       "id": "shot-06",
@@ -57,8 +63,8 @@
       "label": "الأبواب والممر",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-06.bin",
-      "key": "VCRHbrhAhSWqSaBz3ibHSnzpFUDn712/kbOsxQV6fIQ="
+      "preview": "data/previews/shot-06.webp",
+      "full": "data/full/shot-06.bin"
     },
     {
       "id": "shot-07",
@@ -67,8 +73,8 @@
       "label": "لقطة عامة للزون — مقطع واسع",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-07.bin",
-      "key": "xg45qXDASgJiGhNpAEXAW9gY8kQ4LhwLcLF7khxdO24="
+      "preview": "data/previews/shot-07.webp",
+      "full": "data/full/shot-07.bin"
     },
     {
       "id": "shot-08",
@@ -77,8 +83,8 @@
       "label": "لقطة عامة للأدوار والمصعد",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-08.bin",
-      "key": "YVqZdc8JV58KNFNPOBhGkvtO/keQn0vszF4miBozFWs="
+      "preview": "data/previews/shot-08.webp",
+      "full": "data/full/shot-08.bin"
     },
     {
       "id": "shot-09",
@@ -87,8 +93,8 @@
       "label": "بهو المصعد",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-09.bin",
-      "key": "qgzRRfG+XX4wIMd8w9U7Y6ITfzItkns+L3qCUIX95GM="
+      "preview": "data/previews/shot-09.webp",
+      "full": "data/full/shot-09.bin"
     },
     {
       "id": "shot-10",
@@ -97,8 +103,8 @@
       "label": "الدرج والمصعد",
       "width": 1672,
       "height": 941,
-      "asset": "data/shot-10.bin",
-      "key": "FCpYYIa3DJ49DmrlQVBpyVY1HFeU2Kb10uG5hjr9YF4="
+      "preview": "data/previews/shot-10.webp",
+      "full": "data/full/shot-10.bin"
     }
   ]
 }
