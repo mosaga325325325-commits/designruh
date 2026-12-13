@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>عمارة سعد البقمي التجارية</title>
-  <link rel="stylesheet" href="css/styles.css?v=20261213" />
+  <link rel="stylesheet" href="css/styles.css?v=20261213-full" />
 </head>
 <body class="protected-surface" oncontextmenu="return false;" ondragstart="return false;" onselectstart="return false;">
   <!-- Instant Privacy Shield (activates on window blur, visibility hidden, PrintScreen, or print) -->
@@ -33,23 +33,16 @@
     <main class="container main-content">
       <p id="gallery-status" role="status">جارٍ تحميل المعرض…</p>
       <noscript>يرجى تفعيل JavaScript لعرض الصور.</noscript>
-      <section id="gallery-grid" class="gallery-stream" aria-label="عرض الصور"></section>
+      <section class="gallery-section" aria-labelledby="interior-heading">
+        <h2 id="interior-heading">الصور الداخلية</h2>
+        <div id="interior-gallery" class="gallery-stream"></div>
+      </section>
+      <section class="gallery-section" aria-labelledby="exterior-heading">
+        <h2 id="exterior-heading">الصور الخارجية</h2>
+        <div id="exterior-gallery" class="gallery-stream"></div>
+      </section>
     </main>
   </div>
-
-  <dialog id="image-pin-dialog" class="image-pin-dialog" aria-labelledby="image-pin-title">
-    <form id="image-pin-form">
-      <h2 id="image-pin-title">عرض الصورة بالدقة الكاملة</h2>
-      <label for="image-pin">الرقم السري</label>
-      <input id="image-pin" type="password" inputmode="numeric" dir="ltr" maxlength="4"
-        autocomplete="off" aria-describedby="image-pin-error" required autofocus />
-      <p id="image-pin-error" class="image-pin-error" role="alert"></p>
-      <div class="image-pin-actions">
-        <button id="image-pin-submit" type="submit" class="resume-btn">فتح الصورة</button>
-        <button id="image-pin-cancel" type="button" class="image-pin-cancel">إلغاء</button>
-      </div>
-    </form>
-  </dialog>
 
   <!-- Minimal Full-Screen Isolated Photo View -->
   <div id="lightbox" class="lightbox is-hidden" role="dialog" aria-modal="true" aria-label="عرض الصورة">
@@ -68,6 +61,6 @@
   </div>
 
   <script src="js/protector.js?v=20261212"></script>
-  <script src="js/gallery-v2.js?v=20261213-q15"></script>
+  <script src="js/gallery-v2.js?v=20261213-full"></script>
 </body>
 </html>

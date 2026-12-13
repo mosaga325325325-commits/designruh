@@ -1,10 +1,4 @@
 {
-  "pinLock": {
-    "iterations": 600000,
-    "salt": "+zDIEORogEnfvQNjDiFZIw==",
-    "iv": "xjI7qKhVSPH21U0C",
-    "wrappedKey": "2PXJHwu9qw/kUeUvFzjIGom21bTWViwF2Pqw7Y0jcxpDeJTueCRa3cwmt+OY+i4B"
-  },
   "records": [
     {
       "id": "shot-01",
@@ -13,8 +7,8 @@
       "label": "لقطة عامة للمبنى — مقطع واسع",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-01.webp?v=20261213-q15",
-      "full": "data/full/shot-01.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-01.png"
     },
     {
       "id": "shot-02",
@@ -23,8 +17,8 @@
       "label": "لقطة واسعة للبهو والجلسات",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-02.webp?v=20261213-q15",
-      "full": "data/full/shot-02.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-02.png"
     },
     {
       "id": "shot-03",
@@ -33,8 +27,8 @@
       "label": "الاستقبال",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-03.webp?v=20261213-q15",
-      "full": "data/full/shot-03.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-03.png"
     },
     {
       "id": "shot-04",
@@ -43,8 +37,8 @@
       "label": "بهو الدور العلوي",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-04.webp?v=20261213-q15",
-      "full": "data/full/shot-04.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-04.png"
     },
     {
       "id": "shot-05",
@@ -53,8 +47,8 @@
       "label": "المصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-05.webp?v=20261213-q15",
-      "full": "data/full/shot-05.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-05.png"
     },
     {
       "id": "shot-06",
@@ -63,8 +57,8 @@
       "label": "الأبواب والممر",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-06.webp?v=20261213-q15",
-      "full": "data/full/shot-06.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-06.png"
     },
     {
       "id": "shot-07",
@@ -73,8 +67,8 @@
       "label": "لقطة عامة للزون — مقطع واسع",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-07.webp?v=20261213-q15",
-      "full": "data/full/shot-07.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-07.png"
     },
     {
       "id": "shot-08",
@@ -83,8 +77,8 @@
       "label": "لقطة عامة للأدوار والمصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-08.webp?v=20261213-q15",
-      "full": "data/full/shot-08.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-08.png"
     },
     {
       "id": "shot-09",
@@ -93,8 +87,8 @@
       "label": "بهو المصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-09.webp?v=20261213-q15",
-      "full": "data/full/shot-09.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-09.png"
     },
     {
       "id": "shot-10",
@@ -103,8 +97,72 @@
       "label": "الدرج والمصعد",
       "width": 1672,
       "height": 941,
-      "preview": "data/previews/shot-10.webp?v=20261213-q15",
-      "full": "data/full/shot-10.bin"
+      "section": "interior",
+      "asset": "data/images/interior/shot-10.png"
+    },
+    {
+      "id": "exterior-01",
+      "section": "exterior",
+      "label": "الركن الجنوبي الشرقي وقت الغروب",
+      "width": 1344,
+      "height": 756,
+      "asset": "data/images/exterior/exterior-01.jpg"
+    },
+    {
+      "id": "exterior-02",
+      "section": "exterior",
+      "label": "الواجهة الشرقية نهارًا",
+      "width": 1344,
+      "height": 756,
+      "asset": "data/images/exterior/exterior-02.jpg"
+    },
+    {
+      "id": "exterior-03",
+      "section": "exterior",
+      "label": "مدخل درج المكاتب من الواجهة الشرقية",
+      "width": 2720,
+      "height": 1530,
+      "asset": "data/images/exterior/exterior-03.jpg"
+    },
+    {
+      "id": "exterior-05",
+      "section": "exterior",
+      "label": "منظور جوي للمبنى ومحيطه",
+      "width": 1344,
+      "height": 756,
+      "asset": "data/images/exterior/exterior-05.jpg"
+    },
+    {
+      "id": "exterior-06",
+      "section": "exterior",
+      "label": "الركن الجنوبي الشرقي ليلًا",
+      "width": 1344,
+      "height": 756,
+      "asset": "data/images/exterior/exterior-06.jpg"
+    },
+    {
+      "id": "exterior-07",
+      "section": "exterior",
+      "label": "الواجهة الشرقية عند الشفق",
+      "width": 1344,
+      "height": 756,
+      "asset": "data/images/exterior/exterior-07.jpg"
+    },
+    {
+      "id": "exterior-08",
+      "section": "exterior",
+      "label": "منظور ليلي للركن الجنوبي الشرقي",
+      "width": 2720,
+      "height": 1530,
+      "asset": "data/images/exterior/exterior-08.jpg"
+    },
+    {
+      "id": "exterior-09",
+      "section": "exterior",
+      "label": "الواجهة الجنوبية ليلًا",
+      "width": 2720,
+      "height": 1530,
+      "asset": "data/images/exterior/exterior-09.jpg"
     }
   ]
 }
